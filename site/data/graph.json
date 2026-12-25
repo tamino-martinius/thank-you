@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:22:18.681Z",
+  "generatedAt": "2026-12-25T04:22:48.470Z",
   "repoUrl": "https://github.com/tamino-martinius/thank-you",
   "gemThreshold": 1000,
   "me": {
@@ -4355,7 +4355,7 @@
         "kind": "repo",
         "title": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
-        "reactions": 275799,
+        "reactions": 276019,
         "supporters": 0,
         "language": "Python",
         "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4"
@@ -4366,7 +4366,7 @@
         "kind": "repo",
         "title": "react/react",
         "url": "https://github.com/react/react",
-        "reactions": 251494,
+        "reactions": 251560,
         "supporters": 0,
         "language": "JavaScript",
         "avatar": "https://avatars.githubusercontent.com/u/102812?v=4"
@@ -4377,7 +4377,7 @@
         "kind": "repo",
         "title": "d3/d3",
         "url": "https://github.com/d3/d3",
-        "reactions": 114239,
+        "reactions": 114256,
         "supporters": 0,
         "language": "Shell",
         "avatar": "https://avatars.githubusercontent.com/u/1562726?v=4"
@@ -4388,7 +4388,7 @@
         "kind": "repo",
         "title": "microsoft/TypeScript",
         "url": "https://github.com/microsoft/TypeScript",
-        "reactions": 112148,
+        "reactions": 112173,
         "supporters": 0,
         "language": "Go",
         "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4"
@@ -4399,7 +4399,7 @@
         "kind": "repo",
         "title": "mermaid-js/mermaid",
         "url": "https://github.com/mermaid-js/mermaid",
-        "reactions": 91622,
+        "reactions": 91633,
         "supporters": 0,
         "language": "TypeScript",
         "avatar": "https://avatars.githubusercontent.com/u/57169982?v=4"
@@ -4410,7 +4410,7 @@
         "kind": "repo",
         "title": "vitejs/vite",
         "url": "https://github.com/vitejs/vite",
-        "reactions": 84994,
+        "reactions": 85020,
         "supporters": 0,
         "language": "TypeScript",
         "avatar": "https://avatars.githubusercontent.com/u/65625612?v=4"
@@ -4421,7 +4421,7 @@
         "kind": "repo",
         "title": "usestrix/strix",
         "url": "https://github.com/usestrix/strix",
-        "reactions": 81927,
+        "reactions": 82080,
         "supporters": 0,
         "language": "Python",
         "avatar": "https://avatars.githubusercontent.com/u/187630752?v=4"
@@ -4432,7 +4432,7 @@
         "kind": "repo",
         "title": "jestjs/jest",
         "url": "https://github.com/jestjs/jest",
-        "reactions": 45474,
+        "reactions": 45473,
         "supporters": 0,
         "language": "TypeScript",
         "avatar": "https://avatars.githubusercontent.com/u/103283236?v=4"
@@ -4443,7 +4443,7 @@
         "kind": "repo",
         "title": "biomejs/biome",
         "url": "https://github.com/biomejs/biome",
-        "reactions": 26518,
+        "reactions": 26534,
         "supporters": 0,
         "language": "Rust",
         "avatar": "https://avatars.githubusercontent.com/u/140182603?v=4"
@@ -4454,7 +4454,7 @@
         "kind": "repo",
         "title": "ruby/ruby",
         "url": "https://github.com/ruby/ruby",
-        "reactions": 23942,
+        "reactions": 23941,
         "supporters": 0,
         "language": "Ruby",
         "avatar": "https://avatars.githubusercontent.com/u/210414?v=4"
@@ -4465,7 +4465,7 @@
         "kind": "repo",
         "title": "brianc/node-postgres",
         "url": "https://github.com/brianc/node-postgres",
-        "reactions": 13261,
+        "reactions": 13262,
         "supporters": 0,
         "language": "JavaScript",
         "avatar": "https://avatars.githubusercontent.com/u/50081?v=4"
@@ -4476,7 +4476,7 @@
         "kind": "repo",
         "title": "oso95/scroll-world",
         "url": "https://github.com/oso95/scroll-world",
-        "reactions": 11992,
+        "reactions": 12006,
         "supporters": 0,
         "language": "JavaScript",
         "avatar": "https://avatars.githubusercontent.com/u/86410452?v=4"
@@ -4487,7 +4487,7 @@
         "kind": "repo",
         "title": "ljharb/qs",
         "url": "https://github.com/ljharb/qs",
-        "reactions": 8950,
+        "reactions": 8949,
         "supporters": 0,
         "language": "JavaScript",
         "avatar": "https://avatars.githubusercontent.com/u/45469?v=4"
@@ -4509,7 +4509,7 @@
         "kind": "repo",
         "title": "Jakubantalik/transitions.dev",
         "url": "https://github.com/Jakubantalik/transitions.dev",
-        "reactions": 7917,
+        "reactions": 7959,
         "supporters": 0,
         "language": "HTML",
         "avatar": "https://avatars.githubusercontent.com/u/14873517?v=4"
@@ -4602,7 +4602,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
           "url": "https://github.com/microsoft"
         },
-        "stars": 112148,
+        "stars": 112173,
         "language": "Go",
         "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
         "degree": 1,
@@ -4622,14 +4622,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/140182603?v=4",
           "url": "https://github.com/biomejs"
         },
-        "stars": 26518,
+        "stars": 26534,
         "language": "Rust",
         "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
         "degree": 1,
         "usageCount": 14,
         "runtime": false,
         "isStarred": true,
-        "pushedAt": "2026-12-24T04:19:00Z",
+        "pushedAt": "2026-12-24T14:45:55Z",
         "active": true,
         "gem": false
       },
@@ -4642,14 +4642,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/2105791?v=4",
           "url": "https://github.com/webpack"
         },
-        "stars": 2621,
+        "stars": 2622,
         "language": "JavaScript",
         "description": "Webpack's Command Line Interface",
         "degree": 1,
         "usageCount": 12,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-22T23:30:19Z",
+        "pushedAt": "2026-12-24T21:46:51Z",
         "active": true,
         "gem": false
       },
@@ -4669,7 +4669,7 @@
         "usageCount": 12,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-18T21:01:29Z",
+        "pushedAt": "2026-12-24T19:14:10Z",
         "active": true,
         "gem": false
       },
@@ -4682,14 +4682,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/2105791?v=4",
           "url": "https://github.com/webpack"
         },
-        "stars": 66016,
+        "stars": 66021,
         "language": "JavaScript",
         "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
         "degree": 1,
         "usageCount": 12,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-24T04:18:55Z",
+        "pushedAt": "2026-12-25T02:27:20Z",
         "active": true,
         "gem": false
       },
@@ -4742,7 +4742,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/2105791?v=4",
           "url": "https://github.com/webpack"
         },
-        "stars": 7849,
+        "stars": 7850,
         "language": "JavaScript",
         "description": "Serves a webpack app. Updates the browser on changes. Documentation https://webpack.js.org/configuration/dev-server/.",
         "degree": 1,
@@ -4802,7 +4802,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/10780624?v=4",
           "url": "https://github.com/kulshekhar"
         },
-        "stars": 7068,
+        "stars": 7069,
         "language": "TypeScript",
         "description": "A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript.",
         "degree": 1,
@@ -4822,14 +4822,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/103283236?v=4",
           "url": "https://github.com/jestjs"
         },
-        "stars": 45474,
+        "stars": 45473,
         "language": "TypeScript",
         "description": "Delightful JavaScript Testing.",
         "degree": 1,
         "usageCount": 8,
         "runtime": false,
         "isStarred": true,
-        "pushedAt": "2026-12-24T00:45:34Z",
+        "pushedAt": "2026-12-25T00:51:32Z",
         "active": true,
         "gem": false
       },
@@ -4862,7 +4862,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/2565403?v=4",
           "url": "https://github.com/lodash"
         },
-        "stars": 61433,
+        "stars": 61479,
         "language": "JavaScript",
         "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
         "degree": 1,
@@ -4982,7 +4982,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/10076935?v=4",
           "url": "https://github.com/stylelint"
         },
-        "stars": 11581,
+        "stars": 11582,
         "language": "JavaScript",
         "description": "A mighty CSS linter that helps you avoid errors and enforce conventions.",
         "degree": 1,
@@ -5002,14 +5002,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/8296347?v=4",
           "url": "https://github.com/postcss"
         },
-        "stars": 22191,
+        "stars": 22192,
         "language": "JavaScript",
         "description": " Parse CSS and add vendor prefixes to rules by Can I Use",
         "degree": 1,
         "usageCount": 6,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T09:50:53Z",
+        "pushedAt": "2026-12-24T22:54:43Z",
         "active": true,
         "gem": false
       },
@@ -5022,14 +5022,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/6019716?v=4",
           "url": "https://github.com/eslint"
         },
-        "stars": 27788,
+        "stars": 27814,
         "language": "JavaScript",
         "description": "Find and fix problems in your JavaScript code.",
         "degree": 1,
         "usageCount": 5,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T17:21:16Z",
+        "pushedAt": "2026-12-24T07:00:07Z",
         "active": true,
         "gem": false
       },
@@ -5049,7 +5049,7 @@
         "usageCount": 5,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T00:13:42Z",
+        "pushedAt": "2026-12-25T00:17:33Z",
         "active": true,
         "gem": false
       },
@@ -5062,14 +5062,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/65625612?v=4",
           "url": "https://github.com/vitejs"
         },
-        "stars": 84994,
+        "stars": 85020,
         "language": "TypeScript",
         "description": "Next generation frontend tooling. It's fast!",
         "degree": 1,
         "usageCount": 5,
         "runtime": true,
         "isStarred": true,
-        "pushedAt": "2026-12-24T04:10:34Z",
+        "pushedAt": "2026-12-25T03:02:33Z",
         "active": true,
         "gem": false
       },
@@ -5102,7 +5102,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/6570253?v=4",
           "url": "https://github.com/sinonjs"
         },
-        "stars": 9744,
+        "stars": 9743,
         "language": "JavaScript",
         "description": "Test spies, stubs and mocks for JavaScript.",
         "degree": 1,
@@ -5129,7 +5129,7 @@
         "usageCount": 3,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T22:51:22Z",
+        "pushedAt": "2026-12-24T20:03:24Z",
         "active": true,
         "gem": true
       },
@@ -5162,14 +5162,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
           "url": "https://github.com/vuejs"
         },
-        "stars": 4726,
+        "stars": 4725,
         "language": "TypeScript",
         "description": "🚦 The official router for Vue.js",
         "degree": 1,
         "usageCount": 3,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-22T21:27:57Z",
+        "pushedAt": "2026-12-24T20:21:58Z",
         "active": true,
         "gem": false
       },
@@ -5189,7 +5189,7 @@
         "usageCount": 3,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-24T02:18:16Z",
+        "pushedAt": "2026-12-24T21:38:34Z",
         "active": true,
         "gem": false
       },
@@ -5222,7 +5222,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/1075694?v=4",
           "url": "https://github.com/privatenumber"
         },
-        "stars": 12288,
+        "stars": 12290,
         "language": "TypeScript",
         "description": "⚡️ TypeScript Execute | The easiest way to run TypeScript in Node.js",
         "degree": 1,
@@ -5242,7 +5242,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/2232217?v=4",
           "url": "https://github.com/aws"
         },
-        "stars": 13006,
+        "stars": 13004,
         "language": "TypeScript",
         "description": "The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code",
         "degree": 1,
@@ -5262,7 +5262,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/50081?v=4",
           "url": "https://github.com/brianc"
         },
-        "stars": 13261,
+        "stars": 13262,
         "language": "JavaScript",
         "description": "PostgreSQL client for node.js.",
         "degree": 1,
@@ -5282,14 +5282,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/95747107?v=4",
           "url": "https://github.com/vitest-dev"
         },
-        "stars": 17676,
+        "stars": 17682,
         "language": "TypeScript",
         "description": "Next generation testing framework powered by Vite.",
         "degree": 1,
         "usageCount": 3,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-24T02:59:43Z",
+        "pushedAt": "2026-12-24T10:01:41Z",
         "active": true,
         "gem": false
       },
@@ -5302,7 +5302,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/10490573?v=4",
           "url": "https://github.com/knex"
         },
-        "stars": 20324,
+        "stars": 20325,
         "language": "JavaScript",
         "description": "A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use.",
         "degree": 1,
@@ -5322,14 +5322,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
           "url": "https://github.com/vuejs"
         },
-        "stars": 55380,
+        "stars": 55442,
         "language": "TypeScript",
         "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
         "degree": 1,
         "usageCount": 3,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-24T03:37:55Z",
+        "pushedAt": "2026-12-25T03:24:33Z",
         "active": true,
         "gem": false
       },
@@ -5342,14 +5342,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/102812?v=4",
           "url": "https://github.com/react"
         },
-        "stars": 251494,
+        "stars": 251560,
         "language": "JavaScript",
         "description": "The library for web and native user interfaces.",
         "degree": 1,
         "usageCount": 3,
         "runtime": true,
         "isStarred": true,
-        "pushedAt": "2026-12-23T23:45:59Z",
+        "pushedAt": "2026-12-25T01:14:19Z",
         "active": true,
         "gem": false
       },
@@ -5362,14 +5362,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/65625612?v=4",
           "url": "https://github.com/vitejs"
         },
-        "stars": 1198,
+        "stars": 1199,
         "language": "TypeScript",
         "description": "The all-in-one Vite plugin for React projects.",
         "degree": 1,
         "usageCount": 2,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T23:13:14Z",
+        "pushedAt": "2026-12-24T06:40:05Z",
         "active": true,
         "gem": false
       },
@@ -5409,7 +5409,7 @@
         "usageCount": 2,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-24T02:18:16Z",
+        "pushedAt": "2026-12-24T21:38:34Z",
         "active": true,
         "gem": false
       },
@@ -5442,7 +5442,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/88086198?v=4",
           "url": "https://github.com/open-cli-tools"
         },
-        "stars": 7878,
+        "stars": 7880,
         "language": "TypeScript",
         "description": "Run commands concurrently. Like `npm run watch-js & npm run watch-less` but better.",
         "degree": 1,
@@ -5462,7 +5462,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/1515293?v=4",
           "url": "https://github.com/chaijs"
         },
-        "stars": 8265,
+        "stars": 8266,
         "language": "JavaScript",
         "description": "BDD / TDD assertion framework for node.js and the browser that can be paired with any testing framework.",
         "degree": 1,
@@ -5482,7 +5482,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/48019?v=4",
           "url": "https://github.com/Stuk"
         },
-        "stars": 10408,
+        "stars": 10409,
         "language": "JavaScript",
         "description": "Create, read and edit .zip files with Javascript",
         "degree": 1,
@@ -5542,7 +5542,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/25254?v=4",
           "url": "https://github.com/tj"
         },
-        "stars": 28473,
+        "stars": 28472,
         "language": "JavaScript",
         "description": "node.js command-line interfaces made easy",
         "degree": 1,
@@ -5562,7 +5562,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/5658226?v=4",
           "url": "https://github.com/expressjs"
         },
-        "stars": 69802,
+        "stars": 69843,
         "language": "JavaScript",
         "description": "Fast, unopinionated, minimalist web framework for node.",
         "degree": 1,
@@ -5582,14 +5582,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/57169982?v=4",
           "url": "https://github.com/mermaid-js"
         },
-        "stars": 91622,
+        "stars": 91633,
         "language": "TypeScript",
         "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
         "degree": 1,
         "usageCount": 2,
         "runtime": true,
         "isStarred": true,
-        "pushedAt": "2026-12-23T10:02:16Z",
+        "pushedAt": "2026-12-24T17:59:53Z",
         "active": true,
         "gem": false
       },
@@ -5789,7 +5789,7 @@
         "usageCount": 1,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T21:06:11Z",
+        "pushedAt": "2026-12-24T20:59:03Z",
         "active": true,
         "gem": true
       },
@@ -5902,7 +5902,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/5658226?v=4",
           "url": "https://github.com/expressjs"
         },
-        "stars": 2035,
+        "stars": 2036,
         "language": "JavaScript",
         "description": "Parse HTTP request cookies",
         "degree": 1,
@@ -5922,7 +5922,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/20347522?v=4",
           "url": "https://github.com/tediousjs"
         },
-        "stars": 2270,
+        "stars": 2271,
         "language": "JavaScript",
         "description": "Microsoft SQL Server client for Node.js",
         "degree": 1,
@@ -5982,7 +5982,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/1136893?v=4",
           "url": "https://github.com/dcodeIO"
         },
-        "stars": 3795,
+        "stars": 3796,
         "language": "JavaScript",
         "description": "Optimized bcrypt in JavaScript with zero dependencies, with TypeScript support.",
         "degree": 1,
@@ -6002,7 +6002,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/173025?v=4",
           "url": "https://github.com/sidorares"
         },
-        "stars": 4399,
+        "stars": 4401,
         "language": "TypeScript",
         "description": ":zap: fast mysqljs/mysql compatible mysql driver for node.js",
         "degree": 1,
@@ -6022,7 +6022,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/13118722?v=4",
           "url": "https://github.com/suren-atoyan"
         },
-        "stars": 4767,
+        "stars": 4766,
         "language": "TypeScript",
         "description": "Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parcel/etc) configuration files / plugins",
         "degree": 1,
@@ -6042,7 +6042,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/40602590?v=4",
           "url": "https://github.com/opentypejs"
         },
-        "stars": 5071,
+        "stars": 5072,
         "language": "JavaScript",
         "description": "Read and write OpenType fonts using JavaScript.",
         "degree": 1,
@@ -6162,7 +6162,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/8338613?v=4",
           "url": "https://github.com/helmetjs"
         },
-        "stars": 10754,
+        "stars": 10756,
         "language": "TypeScript",
         "description": "Help secure Express apps with various HTTP headers",
         "degree": 1,
@@ -6182,7 +6182,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/10654171?v=4",
           "url": "https://github.com/BrowserSync"
         },
-        "stars": 12292,
+        "stars": 12293,
         "language": "JavaScript",
         "description": "Keep multiple browsers & devices in sync when building websites. https://browsersync.io",
         "degree": 1,
@@ -6202,7 +6202,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/16785467?v=4",
           "url": "https://github.com/googleapis"
         },
-        "stars": 12306,
+        "stars": 12305,
         "language": "TypeScript",
         "description": "Google's officially supported Node.js client library for accessing Google APIs. Support for authorization and authentication with OAuth 2.0, API Keys and JWT (Service Tokens) is included. ",
         "degree": 1,
@@ -6222,7 +6222,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/59565269?v=4",
           "url": "https://github.com/uuidjs"
         },
-        "stars": 15348,
+        "stars": 15347,
         "language": "TypeScript",
         "description": "Generate RFC-compliant UUIDs in JavaScript",
         "degree": 1,
@@ -6242,14 +6242,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/10717820?v=4",
           "url": "https://github.com/konvajs"
         },
-        "stars": 15496,
+        "stars": 15513,
         "language": "TypeScript",
         "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
         "degree": 1,
         "usageCount": 1,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-20T15:03:24Z",
+        "pushedAt": "2026-12-25T02:31:02Z",
         "active": true,
         "gem": false
       },
@@ -6262,14 +6262,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/46634674?v=4",
           "url": "https://github.com/typescript-eslint"
         },
-        "stars": 16510,
+        "stars": 16513,
         "language": "TypeScript",
         "description": ":sparkles: Monorepo for all the tooling which enables ESLint to support TypeScript",
         "degree": 1,
         "usageCount": 1,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-24T03:33:23Z",
+        "pushedAt": "2026-12-24T22:31:23Z",
         "active": true,
         "gem": false
       },
@@ -6282,14 +6282,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/11980392?v=4",
           "url": "https://github.com/commitizen"
         },
-        "stars": 17500,
+        "stars": 17501,
         "language": "JavaScript",
         "description": "The commitizen command line utility. #BlackLivesMatter",
         "degree": 1,
         "usageCount": 1,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-23T21:05:38Z",
+        "pushedAt": "2026-12-24T22:13:15Z",
         "active": true,
         "gem": false
       },
@@ -6302,7 +6302,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/2824157?v=4",
           "url": "https://github.com/auth0"
         },
-        "stars": 18176,
+        "stars": 18177,
         "language": "JavaScript",
         "description": "JsonWebToken implementation for node.js http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html",
         "degree": 1,
@@ -6329,7 +6329,7 @@
         "usageCount": 1,
         "runtime": false,
         "isStarred": false,
-        "pushedAt": "2026-12-24T03:32:18Z",
+        "pushedAt": "2026-12-25T00:44:27Z",
         "active": true,
         "gem": false
       },
@@ -6342,7 +6342,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/9271229?v=4",
           "url": "https://github.com/jsdom"
         },
-        "stars": 21786,
+        "stars": 21787,
         "language": "JavaScript",
         "description": "A JavaScript implementation of various web standards, for use with Node.js",
         "degree": 1,
@@ -6382,7 +6382,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/10248321?v=4",
           "url": "https://github.com/markdown-it"
         },
-        "stars": 22091,
+        "stars": 22093,
         "language": "TypeScript",
         "description": "Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed",
         "degree": 1,
@@ -6422,7 +6422,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/9039821?v=4",
           "url": "https://github.com/highlightjs"
         },
-        "stars": 25036,
+        "stars": 25040,
         "language": "JavaScript",
         "description": "JavaScript syntax highlighter with language auto-detection and zero dependencies.",
         "degree": 1,
@@ -6442,7 +6442,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/4732?v=4",
           "url": "https://github.com/jashkenas"
         },
-        "stars": 27267,
+        "stars": 27266,
         "language": "JavaScript",
         "description": "JavaScript's utility _ belt",
         "degree": 1,
@@ -6462,7 +6462,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/6200624?v=4",
           "url": "https://github.com/gulpjs"
         },
-        "stars": 32890,
+        "stars": 32889,
         "language": "JavaScript",
         "description": "A toolkit to automate & enhance your workflow",
         "degree": 1,
@@ -6502,14 +6502,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/32607881?v=4",
           "url": "https://github.com/parcel-bundler"
         },
-        "stars": 44034,
+        "stars": 44035,
         "language": "Rust",
         "description": "The zero configuration build tool for the web. 📦🚀",
         "degree": 1,
         "usageCount": 1,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-24T01:01:59Z",
+        "pushedAt": "2026-12-25T01:58:54Z",
         "active": true,
         "gem": false
       },
@@ -6522,7 +6522,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/67109815?v=4",
           "url": "https://github.com/tailwindlabs"
         },
-        "stars": 99168,
+        "stars": 99193,
         "language": "TypeScript",
         "description": "A utility-first CSS framework for rapid UI development.",
         "degree": 1,
@@ -6542,7 +6542,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/1562726?v=4",
           "url": "https://github.com/d3"
         },
-        "stars": 114239,
+        "stars": 114256,
         "language": "Shell",
         "description": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
         "degree": 1,
@@ -6802,7 +6802,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/6759814?v=4",
           "url": "https://github.com/TypeStrong"
         },
-        "stars": 13115,
+        "stars": 13116,
         "language": "TypeScript",
         "description": "TypeScript execution and REPL for node.js",
         "degree": 1,
@@ -6922,7 +6922,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/41605645?v=4",
           "url": "https://github.com/plurals"
         },
-        "stars": 2214,
+        "stars": 2213,
         "language": "JavaScript",
         "description": "Pluralize or singularize any word based on a count",
         "degree": 1,
@@ -7022,7 +7022,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
           "url": "https://github.com/microsoft"
         },
-        "stars": 1349,
+        "stars": 1350,
         "language": "TypeScript",
         "description": "Runtime library for TypeScript helpers.",
         "degree": 2,
@@ -7062,14 +7062,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/9287?v=4",
           "url": "https://github.com/isaacs"
         },
-        "stars": 8712,
+        "stars": 8713,
         "language": "TypeScript",
         "description": "glob functionality for node.js",
         "degree": 2,
         "usageCount": 9,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-23T22:04:46Z",
+        "pushedAt": "2026-12-25T00:37:09Z",
         "active": true,
         "gem": false
       },
@@ -7082,7 +7082,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/723678?v=4",
           "url": "https://github.com/nodeca"
         },
-        "stars": 6643,
+        "stars": 6642,
         "language": "TypeScript",
         "description": "JavaScript YAML parser and dumper. Very fast.",
         "degree": 2,
@@ -7102,14 +7102,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/9287?v=4",
           "url": "https://github.com/isaacs"
         },
-        "stars": 3539,
+        "stars": 3540,
         "language": "TypeScript",
         "description": "a glob matcher in javascript",
         "degree": 2,
         "usageCount": 7,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-23T22:11:34Z",
+        "pushedAt": "2026-12-25T00:33:45Z",
         "active": true,
         "gem": false
       },
@@ -7122,14 +7122,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/8296347?v=4",
           "url": "https://github.com/postcss"
         },
-        "stars": 29011,
+        "stars": 29012,
         "language": "TypeScript",
         "description": "Transforming styles with JS plugins",
         "degree": 2,
         "usageCount": 7,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-22T10:59:23Z",
+        "pushedAt": "2026-12-24T15:02:20Z",
         "active": true,
         "gem": false
       },
@@ -7229,7 +7229,7 @@
         "usageCount": 5,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-23T22:17:04Z",
+        "pushedAt": "2026-12-24T22:33:39Z",
         "active": true,
         "gem": true
       },
@@ -7262,14 +7262,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/45469?v=4",
           "url": "https://github.com/ljharb"
         },
-        "stars": 8950,
+        "stars": 8949,
         "language": "JavaScript",
         "description": "A querystring parser and serializer with nesting support",
         "degree": 2,
         "usageCount": 5,
         "runtime": true,
         "isStarred": true,
-        "pushedAt": "2026-12-20T04:38:53Z",
+        "pushedAt": "2026-12-24T22:16:54Z",
         "active": true,
         "gem": false
       },
@@ -7282,14 +7282,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/37521022?v=4",
           "url": "https://github.com/browserslist"
         },
-        "stars": 13596,
+        "stars": 13597,
         "language": "JavaScript",
         "description": "🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env",
         "degree": 2,
         "usageCount": 5,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-20T23:45:16Z",
+        "pushedAt": "2026-12-24T19:17:54Z",
         "active": true,
         "gem": false
       },
@@ -7382,7 +7382,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/16574?v=4",
           "url": "https://github.com/yahoo"
         },
-        "stars": 2928,
+        "stars": 2930,
         "language": "JavaScript",
         "description": "Serialize JavaScript to a superset of JSON that includes regular expressions and functions.",
         "degree": 2,
@@ -7402,7 +7402,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/196390?v=4",
           "url": "https://github.com/kpdecker"
         },
-        "stars": 9237,
+        "stars": 9238,
         "language": "JavaScript",
         "description": "A javascript text differencing implementation.",
         "degree": 2,
@@ -7410,26 +7410,6 @@
         "runtime": true,
         "isStarred": false,
         "pushedAt": "2026-12-23T23:15:23Z",
-        "active": true,
-        "gem": false
-      },
-      {
-        "repo": "paulmillr/chokidar",
-        "url": "https://github.com/paulmillr/chokidar",
-        "owner": {
-          "login": "paulmillr",
-          "name": null,
-          "avatar": "https://avatars.githubusercontent.com/u/574696?v=4",
-          "url": "https://github.com/paulmillr"
-        },
-        "stars": 12287,
-        "language": "TypeScript",
-        "description": "Minimal and efficient cross-platform file watching library",
-        "degree": 2,
-        "usageCount": 4,
-        "runtime": true,
-        "isStarred": false,
-        "pushedAt": "2026-12-18T13:56:35Z",
         "active": true,
         "gem": false
       },
@@ -7609,7 +7589,7 @@
         "usageCount": 3,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-17T18:24:39Z",
+        "pushedAt": "2026-12-24T18:49:57Z",
         "active": true,
         "gem": true
       },
@@ -7702,7 +7682,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/8441312?v=4",
           "url": "https://github.com/pillarjs"
         },
-        "stars": 3190,
+        "stars": 3189,
         "language": "TypeScript",
         "description": "Convert character encodings in pure javascript.",
         "degree": 2,
@@ -7802,7 +7782,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/16504989?v=4",
           "url": "https://github.com/yargs"
         },
-        "stars": 11508,
+        "stars": 11509,
         "language": "JavaScript",
         "description": " yargs the modern, pirate-themed successor to optimist.",
         "degree": 2,
@@ -7810,6 +7790,26 @@
         "runtime": true,
         "isStarred": false,
         "pushedAt": "2026-12-22T19:26:12Z",
+        "active": true,
+        "gem": false
+      },
+      {
+        "repo": "paulmillr/chokidar",
+        "url": "https://github.com/paulmillr/chokidar",
+        "owner": {
+          "login": "paulmillr",
+          "name": null,
+          "avatar": "https://avatars.githubusercontent.com/u/574696?v=4",
+          "url": "https://github.com/paulmillr"
+        },
+        "stars": 12287,
+        "language": "TypeScript",
+        "description": "Minimal and efficient cross-platform file watching library",
+        "degree": 2,
+        "usageCount": 3,
+        "runtime": true,
+        "isStarred": false,
+        "pushedAt": "2026-12-18T13:56:35Z",
         "active": true,
         "gem": false
       },
@@ -8014,26 +8014,6 @@
         "gem": false
       },
       {
-        "repo": "made-in-common/magic-string",
-        "url": "https://github.com/made-in-common/magic-string",
-        "owner": {
-          "login": "made-in-common",
-          "name": null,
-          "avatar": "https://avatars.githubusercontent.com/u/359246012?v=4",
-          "url": "https://github.com/made-in-common"
-        },
-        "stars": 2790,
-        "language": "TypeScript",
-        "description": "Manipulate strings like a wizard",
-        "degree": 2,
-        "usageCount": 2,
-        "runtime": true,
-        "isStarred": false,
-        "pushedAt": "2026-12-23T03:27:35Z",
-        "active": true,
-        "gem": false
-      },
-      {
         "repo": "vuejs/devtools",
         "url": "https://github.com/vuejs/devtools",
         "owner": {
@@ -8042,14 +8022,34 @@
           "avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
           "url": "https://github.com/vuejs"
         },
-        "stars": 2955,
+        "stars": 2956,
         "language": "TypeScript",
         "description": "⚙️ Devtools for debugging Vue.js applications.",
         "degree": 2,
         "usageCount": 2,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-24T02:15:48Z",
+        "pushedAt": "2026-12-24T10:34:24Z",
+        "active": true,
+        "gem": false
+      },
+      {
+        "repo": "nodejs/nan",
+        "url": "https://github.com/nodejs/nan",
+        "owner": {
+          "login": "nodejs",
+          "name": null,
+          "avatar": "https://avatars.githubusercontent.com/u/9950313?v=4",
+          "url": "https://github.com/nodejs"
+        },
+        "stars": 3354,
+        "language": "C++",
+        "description": "Native Abstractions for Node.js",
+        "degree": 2,
+        "usageCount": 2,
+        "runtime": true,
+        "isStarred": false,
+        "pushedAt": "2026-10-18T14:31:45Z",
         "active": true,
         "gem": false
       },
@@ -8062,14 +8062,14 @@
           "avatar": "https://avatars.githubusercontent.com/u/46839968?v=4",
           "url": "https://github.com/ajv-validator"
         },
-        "stars": 14910,
+        "stars": 14912,
         "language": "TypeScript",
         "description": "The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)",
         "degree": 2,
         "usageCount": 2,
         "runtime": true,
         "isStarred": false,
-        "pushedAt": "2026-12-24T00:09:12Z",
+        "pushedAt": "2026-12-24T22:59:38Z",
         "active": true,
         "gem": false
       },
@@ -8082,7 +8082,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/19378685?v=4",
           "url": "https://github.com/handlebars-lang"
         },
-        "stars": 18695,
+        "stars": 18693,
         "language": "JavaScript",
         "description": "Minimal templating on steroids.",
         "degree": 2,
@@ -8162,7 +8162,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/6320506?v=4",
           "url": "https://github.com/browserify"
         },
-        "stars": 1408,
+        "stars": 1409,
         "language": "JavaScript",
         "description": "Node's event emitter for all engines.",
         "degree": 2,
